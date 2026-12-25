@@ -46,11 +46,11 @@ Before implementing anything, make sure there is an issue for it. We have [bug](
 
 ### Branches
 
-Your issue exists. You are still not ready to implement: you should follow our convention for naming branches. Name your branch after its author (you) and its issue number (`N`):  
-`<surname>/<N>-<two-or-three-words>`,  
-ALWAYS in lowercase and with hyphens between the words. For example, Claudio Vestini's branch for issue `#12` on slider colors should be named `vestini/12-slider-color`.
+Your issue exists. You are still not ready to implement: you should follow our convention for naming branches. Name your branch after its issue number (`N`):  
+`<N>-<two-or-three-words>`,  
+ALWAYS in lowercase and with hyphens between the words. For example, a branch for issue `#12` on slider colors should be named `12-slider-color`. If you are asked for your surname in the `AGENTS.md` of a repository, put it in front: `<surname>/<N>-<two-or-three-words>`.
 
-If your change is minor (e.g. under 20 lines in total diff), for instance a typo or extremely small and obvious bug, or if it only touches documentation or bumps a dependency, you do not need to link or create an issue: leave the number out of your branch name, which stands as a replacement for the issue (e.g. `vestini/readme-typo`).
+If your change is minor (e.g. under 20 lines in total diff), for instance a typo or extremely small and obvious bug, or if it only touches documentation or bumps a dependency, you do not need to link or create an issue: leave the number out of your branch name, which stands as a replacement for the issue (e.g. `readme-typo`).
 
 The easiest way to create such a branch is the [GitHub CLI](https://cli.github.com/). Install it with [Homebrew](https://brew.sh/) on macOS, or with `winget` on Windows (for Linux, follow the [install instructions](https://github.com/cli/cli#installation)). Then log in. Here are terminal commands you can run to quickly get set up:
 
@@ -64,7 +64,7 @@ gh auth login                      # on either
 Once you have cloned the repository (check out instructions for how to do this in each repository's README.md), from the folder of the repository you are working on, create your branch:
 
 ```bash
-gh issue develop <N> --name <surname>/<N>-<two-or-three-words> --checkout
+gh issue develop <N> --name <N>-<two-or-three-words> --checkout
 ```
 
 You are now ready to implement.
